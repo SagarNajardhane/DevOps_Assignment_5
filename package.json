@@ -1,0 +1,13 @@
+{
+  "name": "push_to_github",
+  "version": "1.0.0",
+  "description": "This is a sample Node.js project used for Jenkins Pipeline integration.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
